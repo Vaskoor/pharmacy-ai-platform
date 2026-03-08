@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-03-08
+
+- fix: screening ignores blank medication entries
+
 ## 2026-01-19
 
 - feat: adherence rate and upcoming-refill horizon
