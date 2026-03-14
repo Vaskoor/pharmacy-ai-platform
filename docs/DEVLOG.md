@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-03-14
+
+- fix: refill next-date skips used cycles
+
 ## 2026-03-08
 
 - fix: screening ignores blank medication entries
