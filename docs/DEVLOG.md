@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-03-20
+
+- feat: interaction findings expose recommended action
+
 ## 2026-03-14
 
 - fix: refill next-date skips used cycles
