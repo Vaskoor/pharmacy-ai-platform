@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-03-27
+
+- feat: readiness reports loaded rule count
+
 ## 2026-03-20
 
 - feat: interaction findings expose recommended action
