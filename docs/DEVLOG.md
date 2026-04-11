@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-11
+
+- test: clean medication lists produce no findings
+
 ## 2026-04-03
 
 - fix: adherence clamps at 100 percent
