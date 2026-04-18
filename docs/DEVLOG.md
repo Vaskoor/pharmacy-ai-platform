@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-18
+
+- feat: interaction table adds statin-fluconazole rule
+
 ## 2026-04-11
 
 - test: clean medication lists produce no findings
