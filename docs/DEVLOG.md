@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-25
+
+- docs: README documents the conservative-fulfilment policy
+
 ## 2026-04-18
 
 - feat: interaction table adds statin-fluconazole rule
