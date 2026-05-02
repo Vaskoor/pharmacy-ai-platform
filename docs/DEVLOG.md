@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-05-02
+
+- fix: refill horizon sorts chronologically
+
 ## 2026-04-25
 
 - docs: README documents the conservative-fulfilment policy
