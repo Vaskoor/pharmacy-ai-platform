@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-05-10
+
+- chore: service module docstrings aligned with house style
+
 ## 2026-05-02
 
 - fix: refill horizon sorts chronologically
