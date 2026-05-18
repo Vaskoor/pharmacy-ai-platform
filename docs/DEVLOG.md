@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-05-18
+
+- docs: changelog finalized
+
 ## 2026-05-10
 
 - chore: service module docstrings aligned with house style
