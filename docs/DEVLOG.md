@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-05-26
+
+- docs: README backend test instructions
+
 ## 2026-05-18
 
 - docs: changelog finalized
